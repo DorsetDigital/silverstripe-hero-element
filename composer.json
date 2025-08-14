@@ -16,7 +16,7 @@
   ],
   "require": {
     "dnadesign/silverstripe-elemental": "*",
-    "biffbangpow/silverstripe-cta-extension": "^1",
+    "biffbangpow/silverstripe-cta-extension": "dev-CMS6",
     "biffbangpow/silverstripe-element-spacing": "^1"
   },
   "autoload": {
